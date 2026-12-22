@@ -11,3 +11,5 @@
 | `veeam-extjs-dev-server-2.0.0.tgz` | `@veeam-extjs/dev-server` (dev dependency) |
 
 They are part of the Veeam Service Provider Console plugin SDK ("SDK & Plugin examples" on [Veeam KB4311](https://www.veeam.com/kb4311), Veeam account required) and are not redistributed in this repository. Copy them from the SDK's plugin UI template into this folder before running `npm install` or the top-level `build.ps1`.
+
+These packages are Veeam's proprietary UI Kit and are not covered by this repository's MIT License. They are licensed separately under [LICENSE.txt](LICENSE.txt).

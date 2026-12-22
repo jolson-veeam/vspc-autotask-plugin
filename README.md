@@ -84,3 +84,8 @@ packaging/          Plugin package definition (manifest, nuspec, api.yml) + buil
   Portal Operator roles (fail closed).
 - Autotask secrets and the provisioned VSPC API key are encrypted at rest
   (Windows DPAPI, machine scope; AES-GCM elsewhere).
+
+## License
+
+- [MIT License](LICENSE)
+- The Veeam UI packages in [src/UI/vendor/](src/UI/vendor/) (copied there from Veeam's plugin SDK, and compiled into the plugin's UI in the released package) are Veeam's proprietary UI Kit and are not covered by the MIT License. They are licensed separately under [src/UI/vendor/LICENSE.txt](src/UI/vendor/LICENSE.txt).
