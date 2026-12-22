@@ -1,12 +1,11 @@
 # Autotask PSA Integration for Veeam Service Provider Console
 
-A custom integration service for **Veeam Service Provider Console 9.2 and later** (including 9.4) that replicates the
-ConnectWise Manage plugin's feature set for **Autotask PSA**:
+A custom integration service for **Veeam Service Provider Console 9.2 and later** (including 9.4) that connects it to **Autotask PSA**:
 
 | Feature | What it does |
 |---|---|
-| **Companies** | Maps VSPC companies to Autotask companies — exact-name auto-mapping, fuzzy suggestions, manual mapping, and (experimental) VSPC company creation from an Autotask record. |
-| **Billing** | Mirrors the CWM billing model onto Autotask: VSPC services → Autotask **Services**, company → **Contract** (≈ agreement), measured usage → **ContractServiceAdjustments** (≈ addition quantities), so recurring-service contracts always bill measured consumption. |
+| **Companies** | Maps VSPC companies to Autotask companies — exact-name auto-mapping, fuzzy suggestions and manual mapping. |
+| **Billing** | Bills VSPC usage through Autotask contracts: VSPC services → Autotask **Services**, company → **Contract**, measured usage → **ContractServiceAdjustments**, so recurring-service contracts always bill measured consumption. |
 | **Ticketing** | Creates Autotask service tickets from VSPC triggered alarms with a configurable delay window, per-severity priorities and queue; closes tickets when alarms resolve, resolves alarms when tickets close, adds notes on re-trigger. |
 
 The plugin is an ASP.NET Core (.NET 8) service **hosted entirely by the VSPC plugin manager** —
@@ -29,7 +28,7 @@ issues its REST API key automatically, and serves the UI at `/plugins/{pluginId}
 (access limited to Portal Administrator / Portal Operator). Details:
 [packaging/README.md](packaging/README.md).
 
-On first open, a **configuration dialog** pops up automatically (CWM-style): connect to Autotask
+On first open, a **configuration dialog** pops up automatically: connect to Autotask
 (API user, secret, integration code → live validation → healthy status), then enable the
 integration features — the VSPC connection is provisioned automatically. Reopen it any time via
 **Dashboard → Configure Autotask connection…** (it also offers Disconnect). Then:
