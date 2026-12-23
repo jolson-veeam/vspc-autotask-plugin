@@ -18,6 +18,9 @@ storage, DPAPI-encrypted secrets, and background workers run inside the plugin s
 
 ## Quick start
 
+> [!TIP]
+> Install this plugin and more using the [Plugin Manager](https://github.com/VeeamHub/veeam-custom-plugins)!
+
 ```powershell
 .\build.ps1   # runs the unit tests, then produces the signed package
 # → build\VspcAutotaskPlugin.<version>.nupkg
